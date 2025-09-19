@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+
+<body>
+    <h1>Basic Info</h1>
+
+    <form>
+        <input id="name" type="text" placeholder="Enter your Name"><br>
+        <input id="age" type="number" placeholder="Enter your Age"><br>
+        <input id="school" type="text" placeholder="Enter your School"><br>
+        <input type="button" py-click="info_message" value="Generate Message">
+    </form>
+
+    <div id="output"></div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
